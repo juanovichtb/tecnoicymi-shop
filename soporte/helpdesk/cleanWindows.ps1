@@ -1,4 +1,4 @@
-Add-Type -AssemblyName System.Windows.Forms
+﻿Add-Type -AssemblyName System.Windows.Forms
 Add-Type -AssemblyName System.Drawing
 [System.Windows.Forms.Application]::EnableVisualStyles()
 
@@ -22,7 +22,7 @@ function Tam($r) {
 function MB($b) { [math]::Round($b / 1MB, 1) }
 
 $form = New-Object System.Windows.Forms.Form
-$form.Text = "Limpieza Fácil"
+$form.Text = "Limpieza Fácil - tecnoicymi"
 $form.Size = New-Object System.Drawing.Size(560,560)
 $form.StartPosition = "CenterScreen"
 $form.FormBorderStyle = "FixedDialog"
