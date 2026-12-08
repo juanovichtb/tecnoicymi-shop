@@ -1,17 +1,17 @@
-﻿Add-Type -AssemblyName System.Windows.Forms
+Add-Type -AssemblyName System.Windows.Forms
 Add-Type -AssemblyName System.Drawing
 [System.Windows.Forms.Application]::EnableVisualStyles()
 
 $esAdmin = ([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)
 if (-not $esAdmin) {
-    [System.Windows.Forms.MessageBox]::Show("Cierra esta ventana, abre PowerShell como Administrador (clic derecho, Ejecutar como administrador) y vuelve a pegar el comando.","Limpieza Fácil","OK","Warning") | Out-Null
+    [System.Windows.Forms.MessageBox]::Show("Cierra esta ventana, abre PowerShell como Administrador (clic derecho, Ejecutar como administrador) y vuelve a pegar el comando.","Limpieza Facil","OK","Warning") | Out-Null
     return
 }
 
 $items = @(
     @{ N="Temporales del usuario";  R=$env:TEMP;                 D="Archivos que los programas crean y olvidan. Seguro borrarlos." },
     @{ N="Temporales de Windows";   R="$env:SystemRoot\Temp";     D="Lo mismo, creado por el sistema. Seguro borrarlo." },
-    @{ N="Prefetch";                R="$env:SystemRoot\Prefetch"; D="Acelera la apertura de programas. Windows lo recrea; el próximo arranque puede tardar un poco más." }
+    @{ N="Prefetch";                R="$env:SystemRoot\Prefetch"; D="Acelera la apertura de programas. Windows lo recrea; el proximo arranque puede tardar un poco mas." }
 )
 
 function Tam($r) {
@@ -22,7 +22,7 @@ function Tam($r) {
 function MB($b) { [math]::Round($b / 1MB, 1) }
 
 $form = New-Object System.Windows.Forms.Form
-$form.Text = "Limpieza Fácil - tecnoicymi"
+$form.Text = "Limpieza Facil - tecnoicymi"
 $form.Size = New-Object System.Drawing.Size(560,560)
 $form.StartPosition = "CenterScreen"
 $form.FormBorderStyle = "FixedDialog"
@@ -36,7 +36,7 @@ $titulo.Location = "20,15"; $titulo.Size = "500,35"
 $form.Controls.Add($titulo)
 
 $sub = New-Object System.Windows.Forms.Label
-$sub.Text = "Elige qué limpiar. No se borran documentos, fotos ni programas."
+$sub.Text = "Elige que limpiar. No se borran documentos, fotos ni programas."
 $sub.Location = "20,52"; $sub.Size = "510,25"; $sub.ForeColor = "Gray"
 $form.Controls.Add($sub)
 
@@ -97,17 +97,17 @@ $btnAn.Add_Click({
         $it.CB.Text = "$($it.N)  -  $(MB $it.T) MB"
         [System.Windows.Forms.Application]::DoEvents()
     }
-    Escribir "Análisis listo. Total posible: $(MB $total) MB"
+    Escribir "Analisis listo. Total posible: $(MB $total) MB"
     $form.Cursor = "Default"
 })
 
 $btnLim.Add_Click({
     $sel = $items | Where-Object { $_.CB.Checked }
     if (-not $sel) {
-        [System.Windows.Forms.MessageBox]::Show("Marca al menos una opción.","Limpieza Fácil") | Out-Null
+        [System.Windows.Forms.MessageBox]::Show("Marca al menos una opcion.","Limpieza Facil") | Out-Null
         return
     }
-    $r = [System.Windows.Forms.MessageBox]::Show("Se borrarán los archivos temporales seleccionados. ¿Continuar?","Confirmar","YesNo","Question")
+    $r = [System.Windows.Forms.MessageBox]::Show("Se borraran los archivos temporales seleccionados. Desea continuar?","Confirmar","YesNo","Question")
     if ($r -ne "Yes") { return }
 
     $form.Cursor = "WaitCursor"
@@ -128,11 +128,11 @@ $btnLim.Add_Click({
         Escribir "  OK: $(MB $dif) MB liberados"
         $barra.Value = [int](($n / $sel.Count) * 100)
     }
-    Escribir "¡Listo! Total liberado: $(MB $liberado) MB"
+    Escribir "Listo! Total liberado: $(MB $liberado) MB"
     Escribir "Los archivos en uso se omiten; es normal."
     $form.Cursor = "Default"
     $btnLim.Enabled = $true; $btnAn.Enabled = $true
-    [System.Windows.Forms.MessageBox]::Show("Espacio liberado: $(MB $liberado) MB`n`nConsejo: reinicia el equipo para liberar más.","¡Listo!","OK","Information") | Out-Null
+    [System.Windows.Forms.MessageBox]::Show("Espacio liberado: $(MB $liberado) MB`n`nConsejo: reinicia el equipo para liberar mas.","Listo!","OK","Information") | Out-Null
 })
 
 $btnSal.Add_Click({ $form.Close() })
