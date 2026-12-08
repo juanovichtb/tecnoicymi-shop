@@ -1,0 +1,166 @@
+/* Variables: cambia colores y medidas aquí */
+:root {
+    --fondo: #f7f7f7;
+    --texto: #222222;
+    --texto-2: #535353;
+    --texto-3: #777777;
+    --acento: #c97935;
+    --verde: #647a4b;
+    --verde-suave: #f4f7f2;
+    --verde-borde: #d2ded0;
+    --rojo: #c93b2b;
+    --rojo-suave: #fdf2f1;
+    --linea: #cccccc;
+    --blanco: #ffffff;
+    --sombra: 3px 3px 0 #222222;
+    --fuente-pixel: "Press Start 2P", "Courier New", monospace;
+    --fuente-texto: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  }
+  
+  *, *::before, *::after { box-sizing: border-box; }
+  
+  body {
+    margin: 0;
+    background: var(--fondo);
+    color: var(--texto);
+    font-family: var(--fuente-texto);
+    font-weight: 400;
+    line-height: 1.6;
+  }
+  
+  ::selection { background: var(--acento); color: #fff; }
+  
+  p { font-family: var(--fuente-texto); margin: 0 0 1rem; color: var(--texto-2); }
+  a { color: var(--texto); }
+  a:hover { color: var(--acento); }
+  
+  :focus-visible { outline: 3px solid var(--acento); outline-offset: 3px; }
+  
+  /* Contenedor: ancho completo hasta 896px y centrado */
+  .contenedor { width: 100%; max-width: 896px; margin: 0 auto; padding: 1rem; }
+  
+  /* Cajas y tarjetas */
+  .caja { background: var(--blanco); border: 2px solid var(--texto); box-shadow: var(--sombra); border-radius: 0; }
+  .tarjeta { padding: 1.25rem; display: flex; flex-direction: column; gap: .5rem; min-width: 0; }
+  .tarjeta p { margin: 0 0 .5rem; }
+  .tarjeta h3, .titulo-tarjeta {
+    font-family: var(--fuente-pixel); font-size: 12px; line-height: 1.6;
+    text-transform: uppercase; margin: .25rem 0; font-weight: 400;
+  }
+  /* El botón siempre queda abajo: tarjetas parejas */
+  .tarjeta .boton { margin-top: auto; align-self: stretch; }
+  
+  /* Cabecera */
+  .cabecera {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: .75rem; padding: 1rem; margin-bottom: 1rem;
+  }
+  .marca { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem; }
+  .marca-nombre { font-family: var(--fuente-pixel); font-size: 14px; text-transform: uppercase; }
+  .enlace-sitio { font-family: var(--fuente-pixel); font-size: 10px; text-decoration: none; text-transform: uppercase; }
+  
+  /* Badge */
+  .badge {
+    display: inline-block; background: var(--acento); color: #fff;
+    border: 1px solid var(--texto); box-shadow: 1px 1px 0 var(--texto);
+    font-family: var(--fuente-pixel); font-size: 10px; padding: .3rem .5rem; text-transform: uppercase;
+  }
+  
+  /* Hero: en caja, igual que el resto */
+  .hero {
+    background: var(--blanco);
+    border: 2px solid var(--texto);
+    box-shadow: var(--sombra);
+    padding: 1.5rem 1.25rem;
+    margin-bottom: 1rem;
+  }
+  .hero h1 { font-family: var(--fuente-pixel); font-size: 16px; line-height: 1.7; text-transform: uppercase; font-weight: 400; margin: 0 0 1rem; }
+  .hero-texto { font-size: 1.05rem; max-width: 60ch; }
+  
+  /* Botones */
+  .boton {
+    display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+    padding: .85rem 1.1rem; min-height: 44px;
+    font-family: var(--fuente-pixel); font-size: 10px; line-height: 1.5; text-transform: uppercase; text-align: center;
+    text-decoration: none; cursor: pointer; border: 2px solid var(--texto); border-radius: 0;
+    box-shadow: var(--sombra); transition: transform .08s, box-shadow .08s;
+  }
+  .boton-primario { background: var(--acento); color: #fff; }
+  .boton-primario:hover { color: #fff; filter: brightness(1.05); }
+  .boton-secundario { background: #fff; color: var(--texto); }
+  .boton-secundario:hover { color: var(--acento); }
+  .boton:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--texto); }
+  .boton-grande { font-size: 12px; padding: 1.1rem 1.4rem; }
+  .boton svg { flex-shrink: 0; }
+  .botones-fila { display: flex; flex-direction: column; gap: 1rem; }
+  
+  /* Secciones */
+  .seccion { padding: 1rem 0; }
+  .separador { border-top: 2px solid var(--linea); margin-top: 1rem; }
+  .titulo-seccion { font-family: var(--fuente-pixel); font-size: 12px; text-transform: uppercase; font-weight: 400; margin: 0 0 1rem; line-height: 1.6; }
+  .frase-seccion { margin-bottom: 1.25rem; }
+  
+  /* Cuadrículas: minmax(0, 1fr) evita que el contenido ensanche las columnas */
+  .grid-servicios, .grid-utilitarios {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
+  }
+  .grid-servicios > *, .grid-utilitarios > * { min-width: 0; }
+  
+  /* Cuadro de ícono */
+  .cuadro-icono {
+    width: 52px; height: 52px; display: flex; align-items: center; justify-content: center;
+    background: var(--verde-suave); color: var(--verde); border: 2px solid var(--texto);
+  }
+  .cuadro-rojo { background: var(--rojo-suave); color: var(--rojo); }
+  
+  /* Utilitarios */
+  .tarjeta-utilitario { background: var(--blanco); }
+  /* La descripción absorbe el espacio sobrante: aviso, comando y botón quedan alineados */
+  .tarjeta-utilitario p { flex: 1 1 auto; }
+  .tarjeta-utilitario.resaltado { animation: resaltar 2s ease; }
+  @keyframes resaltar {
+    0%, 70% { background: #fbeedd; outline: 3px solid var(--acento); }
+    100% { background: var(--blanco); outline: 3px solid transparent; }
+  }
+  /* El comando se muestra completo, en varias líneas si hace falta */
+  .caja-comando {
+    background: #eeeeee; border: 1px solid var(--texto);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Courier New", monospace;
+    font-size: .8rem; padding: .6rem .75rem; margin: .25rem 0;
+    display: block; max-width: 100%; min-width: 0;
+    white-space: pre-wrap; word-break: break-all;
+  }
+  .aviso-admin {
+    display: inline-block; align-self: flex-start; background: var(--rojo-suave); color: var(--rojo);
+    border: 1px solid var(--rojo); font-size: .8rem; font-weight: 700; padding: .15rem .5rem; margin: 0 0 .25rem;
+  }
+  .mensaje-estado { background: var(--rojo-suave); border: 2px solid var(--rojo); color: #8a2a1e; padding: 1rem; font-weight: 600; margin: 0; }
+  .mensaje-estado.neutro { background: var(--verde-suave); border-color: var(--verde-borde); color: var(--texto-2); }
+  
+  /* Apoyo: ancho completo y centrado */
+  .tarjeta-apoyo { align-items: center; text-align: center; }
+  .tarjeta-apoyo .boton { align-self: center; margin-top: .5rem; }
+  
+  /* Pie */
+  .pie { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .75rem 1.5rem; padding: 1.5rem 0 2rem; color: var(--texto-3); font-size: .9rem; }
+  .pie-marca { font-family: var(--fuente-pixel); font-size: 10px; color: var(--texto); }
+  .pie a { color: var(--texto-2); }
+  .pie a:hover { color: var(--acento); }
+  
+  /* Pantallas medianas */
+  @media (min-width: 640px) {
+    .botones-fila { flex-direction: row; flex-wrap: wrap; }
+    .botones-grandes .boton { flex: 1 1 240px; }
+  }
+  
+  /* Pantallas grandes: servicios en 3 columnas; herramientas llenan siempre la fila */
+  @media (min-width: 840px) {
+    .grid-servicios { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .grid-utilitarios { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+  }
+  
+  @media (prefers-reduced-motion: reduce) {
+    .boton, .tarjeta-utilitario.resaltado { transition: none; animation: none; }
+  }

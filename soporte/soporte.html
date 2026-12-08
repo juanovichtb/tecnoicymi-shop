@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TECNOICYMI | Servicios digitales y herramientas gratis</title>
+    <meta name="description"
+        content="Recargas digitales, licencias digitales y antivirus. Además, herramientas gratuitas para tu computadora. Escríbenos por WhatsApp o correo.">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="TECNOICYMI | Servicios digitales">
+    <meta property="og:description" content="Recargas, licencias, antivirus y herramientas gratuitas.">
+    <meta property="og:url" content="https://www.tecnoicymi.com">
+    <meta property="og:locale" content="es_EC">
+
+    <!-- Favicon opcional: reemplaza "favicon.png" por tu archivo -->
+    <link rel="icon" href="favicon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Press+Start+2P&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./css/soporte.css">
+</head>
+
+<body>
+    <div class="contenedor">
+
+        <!-- 1. CABECERA -->
+        <header class="caja cabecera">
+            <div class="marca">
+                <span class="marca-nombre">TECNOICYMI</span>
+                <span class="badge">SERVICIOS</span>
+            </div>
+            <a class="enlace-sitio" href="https://www.tecnoicymi.com" target="_blank"
+                rel="noopener noreferrer">TECNOICYMI.COM</a>
+        </header>
+
+        <main>
+            <!-- 2. HERO (EDITAR AQUÍ: textos del hero) -->
+            <section class="hero" aria-labelledby="titulo-hero">
+                <h1 id="titulo-hero">Servicios digitales claros y cercanos</h1>
+                <p class="hero-texto">Te ayudamos con recargas, licencias y antivirus, y compartimos herramientas
+                    gratuitas para tu computadora. Cuéntanos qué necesitas y te orientamos.</p>
+                <div class="botones-fila">
+                    <!-- EDITAR AQUÍ: número de WhatsApp y mensaje en el enlace -->
+                    <a class="boton boton-primario"
+                        href="https://wa.me/593982541923?text=Hola%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20consultar%20sobre%20tus%20servicios"
+                        target="_blank" rel="noopener noreferrer">ESCRIBIR POR WHATSAPP</a>
+                    <!-- EDITAR AQUÍ: correo -->
+                    <a class="boton boton-secundario" href="mailto:tecnoicymi.ec@gmail.com">ENVIAR CORREO</a>
+                </div>
+            </section>
+
+            <!-- 3. UTILITARIOS (tarjetas generadas por app.js desde utilitarios.json) -->
+            <section class="seccion" aria-labelledby="titulo-utilitarios">
+                <h2 id="titulo-utilitarios" class="titulo-seccion">HERRAMIENTAS GRATIS</h2>
+                <p class="frase-seccion">Copia el comando, pégalo en PowerShell y listo.</p>
+                <div id="lista-utilitarios" class="grid-utilitarios" aria-live="polite">
+                    <p class="mensaje-estado">Cargando herramientas…</p>
+                </div>
+            </section>
+
+            <!-- 4. SERVICIOS (EDITAR AQUÍ: enlaces de servicios) -->
+            <section class="seccion" aria-labelledby="titulo-servicios">
+                <h2 id="titulo-servicios" class="titulo-seccion">NUESTROS SERVICIOS</h2>
+                <div class="grid-servicios">
+                    <article class="caja tarjeta">
+                        <div class="cuadro-icono" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect width="14" height="20" x="5" y="2" rx="2" ry="2" />
+                                <path d="M12 18h.01" />
+                            </svg>
+                        </div>
+                        <h3>Recargas digitales</h3>
+                        <p>Recarga saldo de forma sencilla, sin filas ni complicaciones.</p>
+                        <a class="boton boton-primario" href="https://www.tecnoicymi.com/proyectos/recargasMoviles.html"
+                            target="_blank" rel="noopener noreferrer">VER MAS</a>
+                    </article>
+
+                    <article class="caja tarjeta">
+                        <div class="cuadro-icono" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="7.5" cy="15.5" r="5.5" />
+                                <path d="m21 2-9.6 9.6" />
+                                <path d="m15.5 7.5 3 3L22 7l-3-3" />
+                            </svg>
+                        </div>
+                        <h3>Licencias digitales</h3>
+                        <p>Licencias para tus programas, con ayuda para activarlas.</p>
+                        <a class="boton boton-primario" href="https://www.tecnoicymi.com/proyectos/licencias.html"
+                            target="_blank" rel="noopener noreferrer">VER MAS</a>
+                    </article>
+
+                    <article class="caja tarjeta">
+                        <div class="cuadro-icono" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+                            </svg>
+                        </div>
+                        <h3>Antivirus</h3>
+                        <p>Protege tu equipo con una solución que te explicamos fácil.</p>
+                        <a class="boton boton-primario" href="https://www.tecnoicymi.com/proyectos/antivirus.html"
+                            target="_blank" rel="noopener noreferrer">VER MAS</a>
+                    </article>
+                </div>
+            </section>
+
+            <!-- 5. APOYO -->
+            <section class="seccion" aria-labelledby="titulo-apoyo">
+                <article class="caja tarjeta tarjeta-apoyo">
+                    <div class="cuadro-icono cuadro-rojo" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M10 2v2" />
+                            <path d="M14 2v2" />
+                            <path
+                                d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1" />
+                            <path d="M6 2v2" />
+                        </svg>
+                    </div>
+                    <h2 id="titulo-apoyo" class="titulo-tarjeta">Invitame un cafecito</h2>
+                    <p>Si alguna herramienta te ayudó, puedes apoyar este proyecto con un aporte voluntario.</p>
+                    <a class="boton boton-primario" href="https://www.paypal.com/ncp/payment/2FS8SD7C4H8CE"
+                        target="_blank" rel="noopener noreferrer">INVITAR UN CAFÉ</a>
+                </article>
+            </section>
+
+            <!-- 6. CONTACTO -->
+            <section class="seccion separador" aria-labelledby="titulo-contacto">
+                <h2 id="titulo-contacto" class="titulo-seccion">CONTACTO</h2>
+                <div class="botones-fila botones-grandes">
+                    <a class="boton boton-primario boton-grande"
+                        href="https://wa.me/593982541923?text=Hola%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20consultar%20sobre%20tus%20servicios"
+                        target="_blank" rel="noopener noreferrer">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+                        </svg>
+                        WHATSAPP
+                    </a>
+                    <a class="boton boton-secundario boton-grande" href="mailto:tecnoicymi.ec@gmail.com">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect width="20" height="16" x="2" y="4" rx="2" />
+                            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                        </svg>
+                        CORREO
+                    </a>
+                </div>
+            </section>
+        </main>
+
+        <!-- 7. PIE -->
+        <footer class="pie separador">
+            <span class="pie-marca">TECNOICYMI</span>
+            <a href="https://www.tecnoicymi.com" target="_blank" rel="noopener noreferrer">www.tecnoicymi.com</a>
+            <span>© <span id="anio"></span></span>
+        </footer>
+    </div>
+
+    <script src="./js/soporte.js"></script>
+</body>
+
+</html>

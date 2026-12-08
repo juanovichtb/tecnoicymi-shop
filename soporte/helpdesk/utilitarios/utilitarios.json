@@ -1,0 +1,18 @@
+[
+  {
+    "id": "rustdesk",
+    "nombre": "Instalar RustDesk",
+    "descripcion": "Descarga e instala RustDesk por ti, para que podamos darte soporte remoto.",
+    "icono": "monitor",
+    "comando": "irm \"https://www.tecnoicymi.com/soporte/helpdesk/rustdesk.ps1\" | iex",
+    "admin": true
+  },
+  {
+    "id": "limpiar-windows",
+    "nombre": "Limpieza de Windows",
+    "descripcion": "Tu computadora acumula archivos temporales que ocupan espacio y no sirven para nada. Esta herramienta los borra por ti para que recuperes espacio. Tus documentos, fotos y programas no se tocan.",
+    "icono": "trash",
+    "comando": "irm \"https://www.tecnoicymi.com/soporte/helpdesk/cleanWin.ps1\" | iex",
+    "admin": true
+  }
+]
