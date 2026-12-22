@@ -14,5 +14,13 @@
     "icono": "trash",
     "comando": "irm \"https://www.tecnoicymi.com/soporte/helpdesk/cleanWin.ps1\" | iex",
     "admin": true
+  },
+  {
+    "id": "info-discos",
+    "nombre": "Informacion de discos",
+    "descripcion": "Abre una ventana que muestra el modelo, el tamano y el estado de salud de los discos de tu computadora. Con un clic puedes copiar los datos para compartirlos con nosotros.",
+    "icono": "hard-drive",
+    "comando": "irm \"https://www.tecnoicymi.com/soporte/helpdesk/info-discos.ps1\" | iex",
+    "admin": false
   }
 ]
