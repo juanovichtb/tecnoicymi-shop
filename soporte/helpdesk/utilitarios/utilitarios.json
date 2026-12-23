@@ -16,6 +16,14 @@
     "admin": true
   },
   {
+    "id": "inventario-programas",
+    "nombre": "Inventario de programas",
+    "descripcion": "Muestra la lista de programas instalados en tu computadora y la guarda en un archivo (CSV para Excel o TXT) en tu Escritorio. El archivo se queda en tu equipo: tu decides si lo compartes.",
+    "icono": "list",
+    "comando": "irm \"https://www.tecnoicymi.com/soporte/helpdesk/inventario-programas.ps1\" | iex",
+    "admin": false
+  },
+  {
     "id": "info-discos",
     "nombre": "Informacion de discos",
     "descripcion": "Abre una ventana que muestra el modelo, el tamano y el estado de salud de los discos de tu computadora. Con un clic puedes copiar los datos para compartirlos con nosotros.",
