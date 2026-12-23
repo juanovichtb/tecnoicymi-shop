@@ -22,5 +22,13 @@
     "icono": "hard-drive",
     "comando": "irm \"https://www.tecnoicymi.com/soporte/helpdesk/info-discos.ps1\" | iex",
     "admin": false
+  },
+  {
+    "id": "wifi-claves",
+    "nombre": "Contrasenas de Wi-Fi",
+    "descripcion": "Muestra las redes Wi-Fi que ya usaste en esta computadora y te deja ver y copiar su contrasena, sin tener que buscar en varios menus. Solo funciona con las redes guardadas en este equipo.",
+    "icono": "wifi",
+    "comando": "irm \"https://www.tecnoicymi.com/soporte/helpdesk/wifi-claves.ps1\" | iex",
+    "admin": true
   }
 ]
